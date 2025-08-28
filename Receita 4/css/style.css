@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #faf4d3;
+}
+
+.titulo_principal{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: white;
+    background-color: #dd3d29;
+    padding: 1%;
+    margin-bottom: 10%;
+}
+
+#botoes {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 0 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    background-color: #dd3d29;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #bb2a1e;
+}
+
+#meuAmor {
+    margin: 20px auto;
+    width: 80%;
+}
+
+.cervejaDiv {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #333;
+    background-color: #fff;
+    border-radius: 5px;
+    transition: opacity 0.5s ease-in-out;
+}
+
+table {
+    width: 50%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #333;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
