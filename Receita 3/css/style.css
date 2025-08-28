@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf4d3;
+    text-align: center;
+}
+
+.titulo_principal{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: white;
+    background-color: #dd3d29;
+    padding: 1%;
+    margin-bottom: 10%;
+}
+
+#conteudoCerveja {
+    margin: 20px auto;
+    padding: 20px;
+    width: 50%;
+    min-height: 60px;
+    border: 1px solid #333;
+    background-color: #fff;
+    opacity: 0; 
+    transition: opacity 0.5s ease-in-out; 
+}
+
+#botaoDiv {
+    margin: 20px auto;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #dd3d29;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #bb2a1e;
+}
